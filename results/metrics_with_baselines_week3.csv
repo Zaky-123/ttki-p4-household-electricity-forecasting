@@ -1,0 +1,11 @@
+split,model,n_evaluated,MAE_kWh,RMSE_kWh,train_rows,features
+test,Naive_t_minus_1,185,4.417605,6.412494,,historical target only
+test,Seasonal_Naive_t_minus_7,185,5.317065,7.077929,,historical target only
+validation,Naive_t_minus_1,185,6.953347,8.798822,,historical target only
+validation,Seasonal_Naive_t_minus_7,185,6.608818,8.732736,,historical target only
+validation,A_calendar,185,5.580475,7.406376,991.000000,day_of_week;month
+test,A_calendar,185,4.354004,5.775255,991.000000,day_of_week;month
+validation,B_calendar_lags,185,5.217077,6.715295,972.000000,day_of_week;month;lag_1;lag_7
+test,B_calendar_lags,185,4.137620,5.582457,972.000000,day_of_week;month;lag_1;lag_7
+validation,C_calendar_lags_rolling,185,4.887913,6.441025,921.000000,day_of_week;month;lag_1;lag_7;rolling_mean_7;rolling_mean_14
+test,C_calendar_lags_rolling,185,3.975746,5.276916,921.000000,day_of_week;month;lag_1;lag_7;rolling_mean_7;rolling_mean_14

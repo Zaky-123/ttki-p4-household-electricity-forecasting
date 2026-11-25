@@ -1,0 +1,7 @@
+feature,importance
+rolling_mean_7,0.396471
+lag_1,0.255067
+rolling_mean_14,0.117679
+lag_7,0.101211
+day_of_week,0.081271
+month,0.048301

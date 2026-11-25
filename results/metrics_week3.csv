@@ -1,0 +1,7 @@
+split,model,n_evaluated,MAE_kWh,RMSE_kWh,train_rows,features
+validation,A_calendar,185,5.580475,7.406376,991,day_of_week;month
+test,A_calendar,185,4.354004,5.775255,991,day_of_week;month
+validation,B_calendar_lags,185,5.217077,6.715295,972,day_of_week;month;lag_1;lag_7
+test,B_calendar_lags,185,4.137620,5.582457,972,day_of_week;month;lag_1;lag_7
+validation,C_calendar_lags_rolling,185,4.887913,6.441025,921,day_of_week;month;lag_1;lag_7;rolling_mean_7;rolling_mean_14
+test,C_calendar_lags_rolling,185,3.975746,5.276916,921,day_of_week;month;lag_1;lag_7;rolling_mean_7;rolling_mean_14

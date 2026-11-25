@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2007-01-05",
+    "rolling7_uses_previous_7_only": true,
+    "rolling14_uses_previous_14_only": true,
+    "current_target_excluded": true
+  },
+  {
+    "date": "2007-03-26",
+    "rolling7_uses_previous_7_only": true,
+    "rolling14_uses_previous_14_only": true,
+    "current_target_excluded": true
+  },
+  {
+    "date": "2008-04-29",
+    "rolling7_uses_previous_7_only": true,
+    "rolling14_uses_previous_14_only": true,
+    "current_target_excluded": true
+  },
+  {
+    "date": "2009-09-11",
+    "rolling7_uses_previous_7_only": true,
+    "rolling14_uses_previous_14_only": true,
+    "current_target_excluded": true
+  },
+  {
+    "date": "2010-10-16",
+    "rolling7_uses_previous_7_only": true,
+    "rolling14_uses_previous_14_only": true,
+    "current_target_excluded": true
+  }
+]

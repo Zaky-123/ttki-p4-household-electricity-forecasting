@@ -1,0 +1,49 @@
+{
+  "valid_target_days": 1417,
+  "train_valid_days": 991,
+  "validation_valid_days": 213,
+  "test_valid_days": 213,
+  "train_period": [
+    "2006-12-17",
+    "2009-09-10"
+  ],
+  "validation_period": [
+    "2009-09-11",
+    "2010-04-16"
+  ],
+  "test_period": [
+    "2010-04-17",
+    "2010-11-25"
+  ],
+  "common_validation_dates": 185,
+  "common_test_dates": 185,
+  "scenarios": {
+    "A_calendar": [
+      "day_of_week",
+      "month"
+    ],
+    "B_calendar_lags": [
+      "day_of_week",
+      "month",
+      "lag_1",
+      "lag_7"
+    ],
+    "C_calendar_lags_rolling": [
+      "day_of_week",
+      "month",
+      "lag_1",
+      "lag_7",
+      "rolling_mean_7",
+      "rolling_mean_14"
+    ]
+  },
+  "model": "RandomForestRegressor",
+  "parameters": {
+    "n_estimators": 300,
+    "max_features": 1.0,
+    "min_samples_leaf": 2,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "leakage_control": "lag features use shift; rolling features use target.shift(1); model fit only on train; validation/test chronological"
+}
