@@ -1,0 +1,5 @@
+split,model,n_evaluated,MAE_kWh,RMSE_kWh
+validation,Naive (t-1),206,6.680300,8.529068
+validation,Seasonal Naive (t-7),206,6.256769,8.393711
+test,Naive (t-1),201,4.441598,6.335808
+test,Seasonal Naive (t-7),201,5.405659,7.103627
