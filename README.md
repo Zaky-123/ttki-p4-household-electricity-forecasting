@@ -1,6 +1,8 @@
 # TTKI P4 — Household Electricity Consumption Forecasting
 
-**Kelompok 2**
+**Anggota Kelompok :** 
+1. Zaky Madilau Barus (3124600103)
+2. Fadhil Muhammad Daffa (3124600118)
 
 **Judul:** Evaluating Lag-Based Feature Engineering for Short-Term Household Electricity Consumption Forecasting
 
