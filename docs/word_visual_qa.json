@@ -1,0 +1,69 @@
+{
+  "Pages": 6,
+  "InlineImageCount": 5,
+  "Figures": [
+    {
+      "Figure": "Alur metodologi penelitian peramalan energi listrik harian. Tahap menit ditelusuri dari kode karena data mentah tidak tersedia; Random Forest dilatih sekali pada train.",
+      "Page": 2,
+      "WidthPt": 453.5,
+      "HeightPt": 319.35,
+      "CaptionPage": 2,
+      "Caption": "Gambar 1. Alur metodologi penelitian peramalan energi listrik harian. Tahap menit ditelusuri dari kode karena data mentah tidak tersedia; Random Forest dilatih sekali pada train."
+    },
+    {
+      "Figure": "Deret waktu energi harian pada 16 Desember 2006–26 November 2010: 1.417 target valid dan 25 target NaN. Latar menandai split; garis terputus pada target yang tidak tersedia.",
+      "Page": 4,
+      "WidthPt": 453.5,
+      "HeightPt": 169.25,
+      "CaptionPage": 4,
+      "Caption": "Gambar 2. Deret waktu energi harian pada 16 Desember 2006–26 November 2010: 1.417 target valid dan 25 target NaN. Latar menandai split; garis terputus pada target yang tidak tersedia."
+    },
+    {
+      "Figure": "Energi aktual dan prediksi lima model pada 185 tanggal test yang sama, 17 April–25 November 2010. Celah garis menandai tanggal yang tidak dievaluasi.",
+      "Page": 4,
+      "WidthPt": 453.5,
+      "HeightPt": 306.6,
+      "CaptionPage": 4,
+      "Caption": "Gambar 3. Energi aktual dan prediksi lima model pada 185 tanggal test yang sama, 17 April–25 November 2010. Celah garis menandai tanggal yang tidak dievaluasi."
+    },
+    {
+      "Figure": "MAE dan RMSE lima model pada 185 tanggal bersama di masing-masing split validation dan test. Nilai dalam kWh mengikuti CSV hasil eksperimen.",
+      "Page": 5,
+      "WidthPt": 453.5,
+      "HeightPt": 239.5,
+      "CaptionPage": 5,
+      "Caption": "Gambar 4. MAE dan RMSE lima model pada 185 tanggal bersama di masing-masing split validation dan test. Nilai dalam kWh mengikuti CSV hasil eksperimen."
+    },
+    {
+      "Figure": "Diagnostik residual RF C pada 185 tanggal test: (a) terhadap waktu, (b) distribusi, dan (c) terhadap prediksi. Residual = aktual − prediksi; positif berarti underprediction dan negatif overprediction.",
+      "Page": 5,
+      "WidthPt": 453.5,
+      "HeightPt": 274.65,
+      "CaptionPage": 5,
+      "Caption": "Gambar 5. Diagnostik residual RF C pada 185 tanggal test: (a) terhadap waktu, (b) distribusi, dan (c) terhadap prediksi. Residual = aktual − prediksi; positif berarti underprediction dan negatif overprediction."
+    }
+  ],
+  "Renderer": "Microsoft Word native SaveAs2 PDF",
+  "Document": "paper/draft.docx",
+  "VisualReview": {
+    "InspectedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "Result": "PASS",
+    "UncroppedAndProportional": true,
+    "CaptionsAdjacentAndSequential": true,
+    "AxesLegendsAndValuesReadableAtPageSize": true,
+    "BlankPages": 0,
+    "BodyFontPt": 10,
+    "CaptionFontPt": 9,
+    "ImageWidthCm": 16,
+    "SourceTemplate": "A4 and original margins retained; no separate lecturer template supplied."
+  },
+  "RenderedDocxSHA256": "4174026128cf779bd8a75d5ae77c26f33d269de46b8713a38b0a48c1d4164f9c",
+  "TemporaryPdfSHA256": "94d54ab7fd1dfdfb586a85f6c93f5b82ccda293f5e205be1888febc382e8a81e"
+}

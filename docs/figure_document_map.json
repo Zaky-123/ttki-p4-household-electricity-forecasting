@@ -1,0 +1,39 @@
+{
+  "source": "paper\\TTKI_Kelompok02_TopikP4_DRAFT.docx",
+  "output": "paper\\draft.docx",
+  "figures": [
+    {
+      "number": 1,
+      "filename": "figures/fig01_research_workflow.png",
+      "caption": "Gambar 1. Alur metodologi penelitian peramalan energi listrik harian. Tahap menit ditelusuri dari kode karena data mentah tidak tersedia; Random Forest dilatih sekali pada train.",
+      "section": "2. METODE"
+    },
+    {
+      "number": 2,
+      "filename": "figures/fig02_daily_energy_series.png",
+      "caption": "Gambar 2. Deret waktu energi harian pada 16 Desember 2006–26 November 2010: 1.417 target valid dan 25 target NaN. Latar menandai split; garis terputus pada target yang tidak tersedia.",
+      "section": "3. HASIL DAN ANALISIS"
+    },
+    {
+      "number": 3,
+      "filename": "figures/fig03_actual_vs_predicted_test.png",
+      "caption": "Gambar 3. Energi aktual dan prediksi lima model pada 185 tanggal test yang sama, 17 April–25 November 2010. Celah garis menandai tanggal yang tidak dievaluasi.",
+      "section": "3. HASIL DAN ANALISIS"
+    },
+    {
+      "number": 4,
+      "filename": "figures/fig04_error_metrics_comparison.png",
+      "caption": "Gambar 4. MAE dan RMSE lima model pada 185 tanggal bersama di masing-masing split validation dan test. Nilai dalam kWh mengikuti CSV hasil eksperimen.",
+      "section": "3. HASIL DAN ANALISIS"
+    },
+    {
+      "number": 5,
+      "filename": "figures/fig05_residual_diagnostics_test.png",
+      "caption": "Gambar 5. Diagnostik residual RF C pada 185 tanggal test: (a) terhadap waktu, (b) distribusi, dan (c) terhadap prediksi. Residual = aktual − prediksi; positif berarti underprediction dan negatif overprediction.",
+      "section": "3. HASIL DAN ANALISIS"
+    }
+  ],
+  "original_intro_and_reference_text": "Preserved",
+  "bibliography_font": "9 pt in the illustrated copy",
+  "images": "inline; caption immediately after image; keep with next"
+}

@@ -1,0 +1,173 @@
+{
+  "source_sha256": {
+    "data/processed/daily_energy_calendar.csv": "01f3fe3b6f90f1e3664255c6400c451fe9db1b6f794b0a506e5893eef3b99ff5",
+    "results/predictions_week3.csv": "d02fc7eaf4191ba03c31bb368806ac89852ba30299a98136c05a96b3366b5836",
+    "results/baseline_predictions_common_dates.csv": "8acaf43c8096e1c589ef366265f3bfa5eb32fff301597c6b2f22971c1b816f8a",
+    "results/metrics_with_baselines_week3.csv": "2b2dd91f12350d0e33aee9d89661524c85339f2d51a533ba116529ca57a1b67e",
+    "src/preprocessing.py": "db754804456af9eb5282aeca10d5a616c6b1e8ec2c65d36f7c1641a1a55f936b",
+    "src/feature_engineering.py": "3c6707c3fd3041c916f7eba8672d33c419df95f3edfcbf0a4d547f194dd7e2c2",
+    "src/run_experiments.py": "c3951d05403a4404518b45ba1d137df8f0b1eb891dbdfe7400c2d9e28f820af1",
+    "src/validation.py": "e55fddf321e6961ebfade23d89857fed3dcb2ce463da0a7efe6edd1ac573e89e",
+    "notebooks/01_data_audit.ipynb": "09f3e2821b5c909f37e1cf03c405e4a7c175383c005dced1fabb8b0b1900e3a2",
+    "notebooks/02_preprocessing.ipynb": "21012ab310b1666351a863b9b8f3709e222cadb01dfaa3daa7e2c6487251a785"
+  },
+  "generator": "src/visualization.py",
+  "png_dpi": 320,
+  "generator_sha256": "fc8d99945e7c808f2b9056e887157aac2ec8dc73851de98ab00686e83a60daed",
+  "libraries": {
+    "matplotlib": "3.10.9",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6"
+  },
+  "raw_available": false,
+  "calendar_dates": 1442,
+  "valid_target_days": 1417,
+  "invalid_target_days": 25,
+  "split_counts": {
+    "train": 991,
+    "validation": 213,
+    "test": 213
+  },
+  "split_periods": {
+    "train": [
+      "2006-12-17",
+      "2009-09-10"
+    ],
+    "validation": [
+      "2009-09-11",
+      "2010-04-16"
+    ],
+    "test": [
+      "2010-04-17",
+      "2010-11-25"
+    ]
+  },
+  "training_complete_counts": {
+    "A_calendar": 991,
+    "B_calendar_lags": 972,
+    "C_calendar_lags_rolling": 921
+  },
+  "common_evaluation_counts": {
+    "validation": 185,
+    "test": 185
+  },
+  "validation_selected_rf": "C_calendar_lags_rolling",
+  "metrics_verification": [
+    {
+      "split": "validation",
+      "model": "Naive_t_minus_1",
+      "n": 185,
+      "MAE_from_saved_predictions": 6.953346708108108,
+      "RMSE_from_saved_predictions": 8.798822292963633
+    },
+    {
+      "split": "validation",
+      "model": "Seasonal_Naive_t_minus_7",
+      "n": 185,
+      "MAE_from_saved_predictions": 6.608817794594595,
+      "RMSE_from_saved_predictions": 8.732735637340783
+    },
+    {
+      "split": "validation",
+      "model": "A_calendar",
+      "n": 185,
+      "MAE_from_saved_predictions": 5.580475081081081,
+      "RMSE_from_saved_predictions": 7.40637571725085
+    },
+    {
+      "split": "validation",
+      "model": "B_calendar_lags",
+      "n": 185,
+      "MAE_from_saved_predictions": 5.217076535135136,
+      "RMSE_from_saved_predictions": 6.715295212415846
+    },
+    {
+      "split": "validation",
+      "model": "C_calendar_lags_rolling",
+      "n": 185,
+      "MAE_from_saved_predictions": 4.88791301081081,
+      "RMSE_from_saved_predictions": 6.441024476829553
+    },
+    {
+      "split": "test",
+      "model": "Naive_t_minus_1",
+      "n": 185,
+      "MAE_from_saved_predictions": 4.417605302702703,
+      "RMSE_from_saved_predictions": 6.412493847291297
+    },
+    {
+      "split": "test",
+      "model": "Seasonal_Naive_t_minus_7",
+      "n": 185,
+      "MAE_from_saved_predictions": 5.31706505945946,
+      "RMSE_from_saved_predictions": 7.077928879139134
+    },
+    {
+      "split": "test",
+      "model": "A_calendar",
+      "n": 185,
+      "MAE_from_saved_predictions": 4.354004264864865,
+      "RMSE_from_saved_predictions": 5.775255439336462
+    },
+    {
+      "split": "test",
+      "model": "B_calendar_lags",
+      "n": 185,
+      "MAE_from_saved_predictions": 4.137620399999999,
+      "RMSE_from_saved_predictions": 5.5824565096450085
+    },
+    {
+      "split": "test",
+      "model": "C_calendar_lags_rolling",
+      "n": 185,
+      "MAE_from_saved_predictions": 3.9757462162162165,
+      "RMSE_from_saved_predictions": 5.276916186653516
+    }
+  ],
+  "residual": {
+    "model": "C_calendar_lags_rolling",
+    "split": "test",
+    "definition": "actual_kwh - predicted_kwh",
+    "n": 185,
+    "underprediction_days": 77,
+    "overprediction_days": 108,
+    "mean_kwh": -0.5644909621621622,
+    "largest_underprediction_date": "2010-10-18",
+    "largest_underprediction_kwh": 20.571294,
+    "largest_overprediction_date": "2010-11-21",
+    "largest_overprediction_kwh": -18.471777000000003,
+    "normality_test_performed": false
+  },
+  "gap_policy": "Reindex onto a full daily calendar; keep unavailable dates NaN, without interpolation.",
+  "figures": [
+    {
+      "file": "figures/fig01_research_workflow.png",
+      "sha256": "7e26066b3e148a75a8a2c21ddffdc0ba2dd77dae78dec84deace6708d65034d1"
+    },
+    {
+      "file": "figures/fig02_daily_energy_series.png",
+      "sha256": "d8b7ccb537049f6d199ee3cb70a7a7e2f740c421eb0b565594dc7fed21852f30"
+    },
+    {
+      "file": "figures/fig03_actual_vs_predicted_test.png",
+      "sha256": "cbcb60fca73f8e0fac28ccc408102c74e47d2be940b012dd33f1b9032c5cceda"
+    },
+    {
+      "file": "figures/fig04_error_metrics_comparison.png",
+      "sha256": "2fbaab3f00e8ee0b3b9f60afcb8d6af1b8a9f7bd0cc8a91efce15c7cc3365eaa"
+    },
+    {
+      "file": "figures/fig05_residual_diagnostics_test.png",
+      "sha256": "3e41b8772f7f77235b6396094dc0920055f2baa2b6892ad7b5756e3a5624ce4e"
+    },
+    {
+      "file": "figures/fig06_daily_coverage.png",
+      "sha256": "11cf1f65765c89fae0088729a1952a847e7a8e817496609c9555c9261a894060"
+    },
+    {
+      "file": "figures/fig07_temporal_distribution.png",
+      "sha256": "17f67c3e8fb93c0384607736134fbd39255c2f8e7c592a8111a580a5828b29fe"
+    }
+  ],
+  "feature_importance": "Not generated: computation method/provenance absent from existing code."
+}

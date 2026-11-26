@@ -1,0 +1,13 @@
+{
+  "checked_original_files": 60,
+  "changed_original_files": [],
+  "unreadable_original_lock_files": [
+    "references\\~$literature_matrix.xlsx"
+  ],
+  "source_docx_paragraphs_preserved": 23,
+  "embedded_images_byte_identical_to_png": 5,
+  "pngs_verified_300dpi_or_higher": 7,
+  "metric_rows_verified": 10,
+  "new_fig08_exists": false,
+  "no_experiment_execution": "Only plotting and document-generation modules run; experiment sources and results hashes unchanged."
+}
